@@ -1,0 +1,251 @@
+/* Home.css */
+.home-page {
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+/* Navbar */
+.home-nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  z-index: 50;
+}
+@media (prefers-color-scheme: dark) {
+  .home-nav { background: rgba(12, 11, 26, 0.8); }
+}
+
+.home-nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.home-nav-links {
+  display: none;
+  gap: 32px;
+}
+.home-nav-links a {
+  color: var(--sub);
+  font-weight: 600;
+}
+.home-nav-links a:hover {
+  color: var(--violet);
+}
+@media (min-width: 900px) {
+  .home-nav-links { display: flex; }
+}
+
+.home-nav-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Brand Pill */
+.hero-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: var(--primary-light, rgba(99, 102, 241, 0.1));
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--primary, #4F46E5);
+  margin-bottom: 20px;
+}
+.hero-brand-pill .pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 8px #10B981;
+}
+
+/* Hero Section */
+.home-hero {
+  padding: 160px 24px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-hero-container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .home-hero-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.home-hero-content {
+  flex: 1;
+  max-width: 540px;
+}
+
+.home-hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 24px;
+}
+
+.home-hero-subtext {
+  font-size: 1.125rem;
+  margin-bottom: 32px;
+}
+
+.home-hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.home-hero-visual {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Mock Card */
+.hero-mock-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 0 0 1px var(--violet), var(--shadow);
+}
+
+.mock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.mock-header h3 {
+  font-size: 1.125rem;
+}
+
+.mock-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mock-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+
+.mock-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--grad-soft);
+  color: var(--violet-d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-family: var(--font-heading);
+}
+@media (prefers-color-scheme: dark) {
+  .mock-avatar { color: var(--violet); }
+}
+
+.mock-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.mock-info strong {
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.mock-info span {
+  font-size: 0.8rem;
+  color: var(--sub);
+}
+
+/* Stats */
+.home-stats {
+  padding: 60px 24px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+
+.home-stats-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .home-stats-container {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+
+.stat-item h2 {
+  font-size: 3rem;
+  margin-bottom: 8px;
+}
+.stat-item p {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+/* Features */
+.home-features {
+  padding: 100px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-features-container {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .home-features-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.feature-card h3 {
+  margin: 20px 0 12px;
+  font-size: 1.25rem;
+}

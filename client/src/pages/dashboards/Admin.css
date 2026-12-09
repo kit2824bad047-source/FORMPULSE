@@ -1,0 +1,152 @@
+/* Admin.css modifications for modern SaaS layout */
+.admin-page {
+  & .stat-icon-wrapper.bg-blue-soft { background: rgba(59, 130, 246, 0.15); }
+  & .stat-icon-wrapper.text-blue { color: #60a5fa; }
+  & .stat-icon-wrapper.bg-purple-soft { background: rgba(168, 85, 247, 0.15); }
+  & .stat-icon-wrapper.text-purple { color: #c084fc; }
+  & .stat-icon-wrapper.bg-green-soft { background: rgba(16, 185, 129, 0.15); }
+  & .stat-icon-wrapper.text-green { color: #34d399; }
+  & .stat-icon-wrapper.bg-red-soft { background: rgba(239, 68, 68, 0.15); }
+  & .stat-icon-wrapper.text-red { color: #f87171; }
+
+  & .quick-action-btn {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    text-align: left;
+    background: var(--color-bg-base);
+    border: 1px solid var(--color-border-subtle);
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  & .quick-action-btn:hover {
+    background: var(--color-bg-surface-hover);
+    border-color: var(--color-border-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  & .qa-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  & .qa-text h4 {
+    margin: 0 0 0.2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  & .qa-text p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+  }
+
+  /* Skeleton loader */
+  & .skeleton-loader {
+    width: 100%;
+    background: linear-gradient(90deg, rgba(255,255,255,0.02) 25%, rgba(255,255,255,0.05) 50%, rgba(255,255,255,0.02) 75%);
+    background-size: 200% 100%;
+    animation: skeletonLoading 1.5s infinite;
+    border-radius: var(--radius-md);
+  }
+
+  /* Legacy overrides for Admin.css */
+  & .user-management {
+    width: 100%;
+  }
+  & .um-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  & .um-controls {
+    display: flex;
+    gap: 1rem;
+  }
+  & .search-input, & .role-filter {
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border-subtle);
+    background: var(--color-bg-surface);
+    color: var(--color-text-primary);
+  }
+  & .search-input:focus, & .role-filter:focus {
+    outline: none;
+    border-color: var(--color-primary-400);
+  }
+  & .table-container {
+    background: var(--color-bg-surface);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    overflow-x: auto;
+  }
+  & .users-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  & .users-table th {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid var(--color-border-subtle);
+    color: var(--color-text-secondary);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+  }
+  & .users-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--color-border-subtle);
+    color: var(--color-text-primary);
+    font-size: 0.9rem;
+  }
+  & .users-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  & .actions-cell {
+    display: flex;
+    gap: 0.5rem;
+  }
+  & .icon-btn {
+    padding: 0.35rem 0.75rem;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  & .edit-btn { background: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+  & .edit-btn:hover { background: rgba(59, 130, 246, 0.25); }
+  & .delete-btn { background: rgba(239, 68, 68, 0.15); color: #f87171; }
+  & .delete-btn:hover { background: rgba(239, 68, 68, 0.25); }
+  & .badge-you {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.1rem 0.4rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.7rem;
+    margin-left: 0.5rem;
+  }
+  & .role-student { color: #c084fc; background: rgba(168, 85, 247, 0.15); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; text-transform: uppercase; font-weight: 600; }
+  & .role-faculty { color: #34d399; background: rgba(16, 185, 129, 0.15); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; text-transform: uppercase; font-weight: 600; }
+  & .role-admin { color: #f87171; background: rgba(239, 68, 68, 0.15); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.75rem; text-transform: uppercase; font-weight: 600; }
+}
+
+@keyframes skeletonLoading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

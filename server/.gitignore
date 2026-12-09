@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment secrets — NEVER commit real credentials
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+
+# Ad-hoc test / debug scripts (kept locally, not in version control)
+test*.js
+check*.js
+seed*.js
+_*.js
+_*.txt
+
+# Logs
+*.log
+logs/
+
+# OS artefacts
+.DS_Store
+Thumbs.db

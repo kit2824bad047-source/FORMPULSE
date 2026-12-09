@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Logs & OS artefacts
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets (Extra Safety)
+*.pem
+*.key
+service-account*.json
+credentials*.json
